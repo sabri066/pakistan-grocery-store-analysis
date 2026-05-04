@@ -1,0 +1,366 @@
+date,day_of_week,month,season,festival_period,estimated_customers,fruits_revenue_pkr,vegetables_revenue_pkr,juices_revenue_pkr,shakes_revenue_pkr,total_revenue_pkr,total_waste_loss_pkr,net_revenue_pkr,quality_rating
+2023-01-01,Sunday,January,Winter,Regular,22,5610,985,0,0,6595,365,6230,Good
+2023-01-02,Monday,January,Winter,Regular,21,4830,920,0,0,5750,406,5344,Good
+2023-01-03,Tuesday,January,Winter,Regular,22,4830,920,0,0,5750,415,5335,Mixed
+2023-01-04,Wednesday,January,Winter,Regular,24,5310,935,0,0,6245,379,5866,Good
+2023-01-05,Thursday,January,Winter,Regular,21,4830,920,0,0,5750,470,5280,Mixed
+2023-01-06,Friday,January,Winter,Regular,21,5610,985,0,0,6595,365,6230,Good
+2023-01-07,Saturday,January,Winter,Regular,24,4830,920,0,0,5750,355,5395,Good
+2023-01-08,Sunday,January,Winter,Regular,23,5610,985,0,0,6595,496,6099,Good
+2023-01-09,Monday,January,Winter,Regular,21,4830,920,0,0,5750,415,5335,Good
+2023-01-10,Tuesday,January,Winter,Regular,22,5610,985,0,0,6595,474,6121,Mixed
+2023-01-11,Wednesday,January,Winter,Regular,21,4830,920,0,0,5750,377,5373,Good
+2023-01-12,Thursday,January,Winter,Regular,21,5610,1125,0,0,6735,444,6291,Good
+2023-01-13,Friday,January,Winter,Regular,22,4830,935,0,0,5765,365,5400,Good
+2023-01-14,Saturday,January,Winter,Regular,19,4830,920,0,0,5750,465,5285,Good
+2023-01-15,Sunday,January,Winter,Regular,19,5610,1140,0,0,6750,394,6356,Good
+2023-01-16,Monday,January,Winter,Regular,21,5610,1125,0,0,6735,488,6247,Good
+2023-01-17,Tuesday,January,Winter,Regular,20,4830,935,0,0,5765,485,5280,Mixed
+2023-01-18,Wednesday,January,Winter,Regular,22,5310,935,0,0,6245,433,5812,Good
+2023-01-19,Thursday,January,Winter,Regular,20,4830,920,0,0,5750,376,5374,Good
+2023-01-20,Friday,January,Winter,Regular,19,4830,935,0,0,5765,411,5354,Mixed
+2023-01-21,Saturday,January,Winter,Regular,24,5610,1125,0,0,6735,516,6219,Good
+2023-01-22,Sunday,January,Winter,Regular,21,5610,1140,0,0,6750,378,6372,Mixed
+2023-01-23,Monday,January,Winter,Regular,22,5610,1125,0,0,6735,406,6329,Good
+2023-01-24,Tuesday,January,Winter,Regular,19,5610,1125,0,0,6735,525,6210,Good
+2023-01-25,Wednesday,January,Winter,Regular,21,4830,920,0,0,5750,406,5344,Good
+2023-01-26,Thursday,January,Winter,Regular,22,5610,985,0,0,6595,518,6077,Mixed
+2023-01-27,Friday,January,Winter,Regular,20,4910,935,0,0,5845,378,5468,Poor
+2023-01-28,Saturday,January,Winter,Regular,22,5310,935,0,0,6245,500,5746,Good
+2023-01-29,Sunday,January,Winter,Regular,21,4830,935,0,0,5765,394,5370,Good
+2023-01-30,Monday,January,Winter,Regular,21,4830,935,0,0,5765,403,5362,Good
+2023-01-31,Tuesday,January,Winter,Regular,21,5610,1140,0,0,6750,463,6287,Good
+2023-02-01,Wednesday,February,Winter,Regular,24,5610,1140,0,0,6750,473,6277,Good
+2023-02-02,Thursday,February,Winter,Regular,21,4830,920,0,0,5750,390,5360,Good
+2023-02-03,Friday,February,Winter,Regular,20,5610,985,0,0,6595,400,6195,Poor
+2023-02-04,Saturday,February,Winter,Regular,23,5310,935,0,0,6245,558,5687,Good
+2023-02-05,Sunday,February,Winter,Regular,20,5610,985,0,0,6595,494,6101,Good
+2023-02-06,Monday,February,Winter,Regular,22,5610,985,0,0,6595,374,6221,Good
+2023-02-07,Tuesday,February,Winter,Regular,18,4830,920,0,0,5750,442,5308,Good
+2023-02-08,Wednesday,February,Winter,Regular,19,4830,935,0,0,5765,382,5383,Good
+2023-02-09,Thursday,February,Winter,Regular,22,4910,935,0,0,5845,315,5530,Good
+2023-02-10,Friday,February,Winter,Regular,23,5610,1140,0,0,6750,497,6253,Good
+2023-02-11,Saturday,February,Winter,Regular,22,4830,920,0,0,5750,431,5319,Good
+2023-02-12,Sunday,February,Winter,Regular,21,5610,1140,0,0,6750,439,6311,Good
+2023-02-13,Monday,February,Winter,Regular,21,4830,935,0,0,5765,403,5362,Good
+2023-02-14,Tuesday,February,Winter,Regular,19,5610,985,0,0,6595,540,6055,Mixed
+2023-02-15,Wednesday,February,Winter,Regular,20,4830,920,0,0,5750,389,5361,Good
+2023-02-16,Thursday,February,Winter,Regular,21,4830,920,0,0,5750,456,5294,Good
+2023-02-17,Friday,February,Winter,Regular,23,4830,920,0,0,5750,398,5352,Good
+2023-02-18,Saturday,February,Winter,Regular,22,5310,935,0,0,6245,453,5792,Good
+2023-02-19,Sunday,February,Winter,Regular,19,4830,920,0,0,5750,416,5334,Good
+2023-02-20,Monday,February,Winter,Regular,22,4830,920,0,0,5750,371,5379,Poor
+2023-02-21,Tuesday,February,Winter,Regular,21,4830,920,0,0,5750,465,5285,Good
+2023-02-22,Wednesday,February,Winter,Regular,20,5610,985,0,0,6595,468,6127,Good
+2023-02-23,Thursday,February,Winter,Regular,22,5610,985,0,0,6595,527,6068,Mixed
+2023-02-24,Friday,February,Winter,Regular,23,5610,1125,0,0,6735,361,6374,Good
+2023-02-25,Saturday,February,Winter,Regular,23,4830,920,0,0,5750,345,5405,Good
+2023-02-26,Sunday,February,Winter,Regular,20,4830,920,0,0,5750,460,5290,Good
+2023-02-27,Monday,February,Winter,Regular,21,5610,1125,0,0,6735,478,6258,Good
+2023-02-28,Tuesday,February,Winter,Regular,22,5610,1140,0,0,6750,491,6259,Good
+2023-03-01,Wednesday,March,Spring-Autumn,Regular,53,12480,2395,0,0,14875,1011,13864,Good
+2023-03-02,Thursday,March,Spring-Autumn,Regular,48,12780,2445,0,0,15225,1133,14092,Mixed
+2023-03-03,Friday,March,Spring-Autumn,Regular,49,12780,2445,0,0,15225,1119,14106,Good
+2023-03-04,Saturday,March,Spring-Autumn,Regular,46,12400,2380,0,0,14780,959,13821,Good
+2023-03-05,Sunday,March,Spring-Autumn,Regular,45,12480,2395,0,0,14875,1180,13695,Good
+2023-03-06,Monday,March,Spring-Autumn,Regular,52,12400,2380,0,0,14780,1057,13723,Mixed
+2023-03-07,Tuesday,March,Spring-Autumn,Regular,54,12780,2445,0,0,15225,1009,14216,Good
+2023-03-08,Wednesday,March,Spring-Autumn,Regular,49,10970,2120,0,0,13090,1006,12084,Good
+2023-03-09,Thursday,March,Spring-Autumn,Regular,53,12780,2445,0,0,15225,910,14315,Mixed
+2023-03-10,Friday,March,Spring-Autumn,Regular,51,13180,2460,0,0,15640,1081,14559,Good
+2023-03-11,Saturday,March,Spring-Autumn,Regular,47,11370,2135,0,0,13505,1023,12482,Good
+2023-03-12,Sunday,March,Spring-Autumn,Regular,51,11750,2200,0,0,13950,1117,12833,Good
+2023-03-13,Monday,March,Spring-Autumn,Regular,55,13180,2460,0,0,15640,1093,14547,Poor
+2023-03-14,Tuesday,March,Spring-Autumn,Regular,49,12400,2380,0,0,14780,1230,13550,Mixed
+2023-03-15,Wednesday,March,Spring-Autumn,Regular,55,12780,2445,0,0,15225,1313,13912,Good
+2023-03-16,Thursday,March,Spring-Autumn,Regular,40,12780,2445,0,0,15225,1100,14125,Good
+2023-03-17,Friday,March,Spring-Autumn,Regular,52,11750,2200,0,0,13950,953,12997,Good
+2023-03-18,Saturday,March,Spring-Autumn,Regular,50,12480,2395,0,0,14875,882,13993,Good
+2023-03-19,Sunday,March,Spring-Autumn,Regular,48,12480,2395,0,0,14875,1073,13802,Good
+2023-03-20,Monday,March,Spring-Autumn,Regular,50,12780,2445,0,0,15225,841,14384,Good
+2023-03-21,Tuesday,March,Spring-Autumn,Regular,43,12780,2445,0,0,15225,805,14420,Good
+2023-03-22,Wednesday,March,Spring-Autumn,Regular,49,12480,2395,0,0,14875,1091,13784,Good
+2023-03-23,Thursday,March,Spring-Autumn,Ramadan,96,22140,4235,0,0,26375,1949,24426,Good
+2023-03-24,Friday,March,Spring-Autumn,Ramadan,100,22840,4300,0,0,27140,1982,25158,Good
+2023-03-25,Saturday,March,Spring-Autumn,Ramadan,93,21030,3955,0,0,24985,1559,23426,Good
+2023-03-26,Sunday,March,Spring-Autumn,Ramadan,92,24150,4565,0,0,28715,1793,26922,Good
+2023-03-27,Monday,March,Spring-Autumn,Ramadan,93,24150,4580,0,0,28730,2276,26454,Good
+2023-03-28,Tuesday,March,Spring-Autumn,Ramadan,98,22440,4300,0,0,26740,2348,24392,Good
+2023-03-29,Wednesday,March,Spring-Autumn,Ramadan,96,21410,4040,0,0,25450,1549,23901,Good
+2023-03-30,Thursday,March,Spring-Autumn,Ramadan,93,22060,4220,0,0,26280,1939,24341,Good
+2023-03-31,Friday,March,Spring-Autumn,Ramadan,96,21330,4025,0,0,25355,1824,23530,Good
+2023-04-01,Saturday,April,Summer,Ramadan,181,58940,7960,9330,8620,84850,15307,69543,Good
+2023-04-02,Sunday,April,Summer,Ramadan,186,60530,8225,9460,8950,87165,19946,67219,Good
+2023-04-03,Monday,April,Summer,Ramadan,175,58020,7895,9280,8550,83745,17410,66335,Mixed
+2023-04-04,Tuesday,April,Summer,Ramadan,178,60030,8225,9410,8950,86615,17476,69139,Mixed
+2023-04-05,Wednesday,April,Summer,Ramadan,177,62540,8520,9790,9360,90210,16452,73758,Mixed
+2023-04-06,Thursday,April,Summer,Ramadan,170,58000,7895,9280,8550,83725,18046,65679,Good
+2023-04-07,Friday,April,Summer,Ramadan,182,58960,7960,9330,8620,84870,16228,68642,Good
+2023-04-08,Saturday,April,Summer,Ramadan,182,65690,8880,10470,9650,94690,19564,75126,Mixed
+2023-04-09,Sunday,April,Summer,Ramadan,180,66780,9145,10550,9980,96455,19335,77120,Good
+2023-04-10,Monday,April,Summer,Ramadan,178,66480,9095,10550,9910,96035,19531,76504,Mixed
+2023-04-11,Tuesday,April,Summer,Ramadan,171,59490,8020,9330,8810,85650,16636,69014,Mixed
+2023-04-12,Wednesday,April,Summer,Ramadan,177,66240,8940,10470,9840,95490,18988,76502,Good
+2023-04-13,Thursday,April,Summer,Ramadan,178,65690,8880,10470,9650,94690,19506,75184,Good
+2023-04-14,Friday,April,Summer,Ramadan,175,57050,7700,8900,8480,82130,17074,65056,Good
+2023-04-15,Saturday,April,Summer,Ramadan,179,57030,7700,8900,8480,82110,17267,64843,Poor
+2023-04-16,Sunday,April,Summer,Ramadan,183,59730,8175,9410,8880,86195,18532,67663,Good
+2023-04-17,Monday,April,Summer,Ramadan,193,57920,7895,9280,8550,83645,17092,66553,Mixed
+2023-04-18,Tuesday,April,Summer,Ramadan,181,58340,7945,9280,8620,84185,18246,65939,Good
+2023-04-19,Wednesday,April,Summer,Eid ul Fitr Preparation,158,57700,7880,9280,8550,83410,18230,65180,Good
+2023-04-20,Thursday,April,Summer,Eid ul Fitr Preparation,156,55020,7405,8570,8070,79065,16028,63037,Good
+2023-04-21,Friday,April,Summer,Eid ul Fitr Day,158,61770,8305,9710,9100,88885,18111,70774,Mixed
+2023-04-22,Saturday,April,Summer,Eid ul Fitr Day,170,59490,8020,9330,8810,85650,17005,68645,Good
+2023-04-23,Sunday,April,Summer,Shawwal Marriage Season,152,52190,7040,8190,7590,75010,15277,59733,Good
+2023-04-24,Monday,April,Summer,Shawwal Marriage Season,168,52190,7040,8190,7590,75010,17487,57523,Poor
+2023-04-25,Tuesday,April,Summer,Shawwal Marriage Season,150,54720,7335,8570,8000,78625,13927,64698,Good
+2023-04-26,Wednesday,April,Summer,Shawwal Marriage Season,154,49060,6700,7710,7380,70850,14832,56018,Poor
+2023-04-27,Thursday,April,Summer,Shawwal Marriage Season,151,54020,7320,8520,8000,77860,15151,62709,Mixed
+2023-04-28,Friday,April,Summer,Shawwal Marriage Season,144,56730,7685,8700,8400,81515,16564,64952,Poor
+2023-04-29,Saturday,April,Summer,Shawwal Marriage Season,159,52960,7115,8390,7860,76325,16376,59949,Good
+2023-04-30,Sunday,April,Summer,Shawwal Marriage Season,157,50300,6780,7760,7450,72290,13629,58661,Good
+2023-05-01,Monday,May,Summer,Shawwal Marriage Season,157,48290,6625,7510,7110,69535,13828,55707,Good
+2023-05-02,Tuesday,May,Summer,Shawwal Marriage Season,145,52760,7100,8190,7780,75830,14161,61669,Good
+2023-05-03,Wednesday,May,Summer,Shawwal Marriage Season,161,56830,7685,8700,8400,81615,16822,64793,Good
+2023-05-04,Thursday,May,Summer,Shawwal Marriage Season,142,47250,6420,7380,6970,68020,13707,54313,Mixed
+2023-05-05,Friday,May,Summer,Shawwal Marriage Season,155,51270,6975,8140,7520,73905,14338,59567,Good
+2023-05-06,Saturday,May,Summer,Shawwal Marriage Season,166,52210,7040,8190,7590,75030,17372,57658,Poor
+2023-05-07,Sunday,May,Summer,Shawwal Marriage Season,145,55810,7620,8650,8330,80410,15225,65185,Mixed
+2023-05-08,Monday,May,Summer,Shawwal Marriage Season,148,49060,6700,7710,7380,70850,15595,55255,Good
+2023-05-09,Tuesday,May,Summer,Shawwal Marriage Season,152,48490,6640,7710,7190,70030,14788,55242,Poor
+2023-05-10,Wednesday,May,Summer,Shawwal Marriage Season,148,54000,7320,8520,8000,77840,16565,61275,Mixed
+2023-05-11,Thursday,May,Summer,Shawwal Marriage Season,141,56730,7685,8700,8400,81515,14236,67279,Good
+2023-05-12,Friday,May,Summer,Shawwal Marriage Season,152,48510,6640,7710,7190,70050,14492,55558,Mixed
+2023-05-13,Saturday,May,Summer,Shawwal Marriage Season,144,54220,7335,8520,8000,78075,14503,63572,Good
+2023-05-14,Sunday,May,Summer,Shawwal Marriage Season,155,49980,6765,7760,7450,71955,15799,56156,Good
+2023-05-15,Monday,May,Summer,Shawwal Marriage Season,145,49040,6700,7710,7380,70830,13406,57424,Good
+2023-05-16,Tuesday,May,Summer,Shawwal Marriage Season,162,51570,7025,8140,7590,74325,13890,60435,Good
+2023-05-17,Wednesday,May,Summer,Shawwal Marriage Season,146,57050,7700,8900,8480,82130,18029,64101,Mixed
+2023-05-18,Thursday,May,Summer,Shawwal Marriage Season,149,51270,6975,8140,7520,73905,15370,58535,Good
+2023-05-19,Friday,May,Summer,Shawwal Marriage Season,157,54000,7320,8520,8000,77840,15844,61996,Poor
+2023-05-20,Saturday,May,Summer,Shawwal Marriage Season,143,48270,6485,7430,7040,69225,14153,55072,Poor
+2023-05-21,Sunday,May,Summer,Regular,96,31960,4300,5170,4660,46090,9103,36987,Mixed
+2023-05-22,Monday,May,Summer,Regular,103,34070,4595,5300,4990,48955,10372,38583,Mixed
+2023-05-23,Tuesday,May,Summer,Regular,84,36800,4940,5680,5470,52890,9930,42960,Mixed
+2023-05-24,Wednesday,May,Summer,Regular,96,31340,4285,4920,4580,45125,9655,35470,Good
+2023-05-25,Thursday,May,Summer,Regular,96,36800,4940,5680,5470,52890,11246,41644,Good
+2023-05-26,Friday,May,Summer,Regular,100,36780,4940,5680,5470,52870,12672,40198,Good
+2023-05-27,Saturday,May,Summer,Regular,86,36780,4940,5680,5470,52870,10553,42317,Good
+2023-05-28,Sunday,May,Summer,Regular,86,35560,4860,5430,5320,51170,10456,40714,Mixed
+2023-05-29,Monday,May,Summer,Regular,98,34990,4800,5430,5130,50350,9011,41339,Good
+2023-05-30,Tuesday,May,Summer,Regular,96,33750,4580,5300,4990,48620,9388,39232,Mixed
+2023-05-31,Wednesday,May,Summer,Regular,96,34990,4800,5430,5130,50350,10756,39594,Mixed
+2023-06-01,Thursday,June,Summer,Regular,97,35540,4860,5430,5320,51150,10277,40873,Good
+2023-06-02,Friday,June,Summer,Regular,90,34770,4645,5350,5060,49825,10522,39303,Good
+2023-06-03,Saturday,June,Summer,Regular,96,31320,4285,4920,4580,45105,9791,35314,Good
+2023-06-04,Sunday,June,Summer,Regular,96,36180,4875,5680,5400,52135,10225,41910,Good
+2023-06-05,Monday,June,Summer,Regular,90,33730,4580,5300,4990,48600,9578,39022,Poor
+2023-06-06,Tuesday,June,Summer,Regular,107,36780,4940,5680,5470,52870,10592,42278,Good
+2023-06-07,Wednesday,June,Summer,Regular,98,33970,4595,5300,4990,48855,9843,39012,Good
+2023-06-08,Thursday,June,Summer,Regular,87,31020,4235,4920,4510,44685,9150,35535,Good
+2023-06-09,Friday,June,Summer,Regular,99,36160,4875,5680,5400,52115,11450,40665,Good
+2023-06-10,Saturday,June,Summer,Regular,88,30700,4220,4920,4510,44350,8596,35754,Mixed
+2023-06-11,Sunday,June,Summer,Regular,100,32730,4515,5250,4920,47415,10124,37291,Poor
+2023-06-12,Monday,June,Summer,Regular,102,31960,4300,5170,4660,46090,10331,35759,Good
+2023-06-13,Tuesday,June,Summer,Regular,89,31960,4300,5170,4660,46090,9486,36604,Good
+2023-06-14,Wednesday,June,Summer,Regular,101,36780,4940,5680,5470,52870,11940,40930,Poor
+2023-06-15,Thursday,June,Summer,Regular,97,36780,4940,5680,5470,52870,10612,42258,Poor
+2023-06-16,Friday,June,Summer,Regular,100,36480,4925,5680,5470,52555,10510,42045,Mixed
+2023-06-17,Saturday,June,Summer,Regular,107,33750,4580,5300,4990,48620,9072,39548,Mixed
+2023-06-18,Sunday,June,Summer,Regular,93,31540,4300,5120,4660,45620,7829,37791,Good
+2023-06-19,Monday,June,Summer,Regular,89,32730,4515,5250,4920,47415,10549,36866,Good
+2023-06-20,Tuesday,June,Summer,Regular,89,36800,4940,5680,5470,52890,11647,41243,Good
+2023-06-21,Wednesday,June,Summer,Regular,89,33450,4565,5300,4990,48305,9921,38384,Good
+2023-06-22,Thursday,June,Summer,Regular,94,35010,4800,5430,5130,50370,10865,39505,Poor
+2023-06-23,Friday,June,Summer,Regular,97,36160,4875,5680,5400,52115,9999,42116,Mixed
+2023-06-24,Saturday,June,Summer,Regular,96,31340,4285,4920,4580,45125,9536,35589,Mixed
+2023-06-25,Sunday,June,Summer,Regular,100,34470,4595,5350,4990,49405,9516,39889,Good
+2023-06-26,Monday,June,Summer,Eid ul Adha Preparation,161,52740,7100,8190,7780,75810,17438,58372,Mixed
+2023-06-27,Tuesday,June,Summer,Eid ul Adha Preparation,171,58020,7895,9280,8550,83745,16601,67144,Mixed
+2023-06-28,Wednesday,June,Summer,Eid ul Adha,207,71420,9715,11360,10530,103025,21237,81788,Good
+2023-06-29,Thursday,June,Summer,Regular,113,32710,4375,5170,4850,47105,10050,37055,Good
+2023-06-30,Friday,June,Summer,Regular,99,32710,4375,5170,4850,47105,10045,37060,Good
+2023-07-01,Saturday,July,Summer,Eid ul Adha,203,81000,11000,12680,11960,116640,24506,92134,Mixed
+2023-07-02,Sunday,July,Summer,Eid ul Adha,201,74230,10080,11740,11010,107060,21197,85863,Good
+2023-07-03,Monday,July,Summer,Regular,98,33750,4580,5300,4990,48620,9585,39035,Mixed
+2023-07-04,Tuesday,July,Summer,Regular,93,32710,4375,5170,4850,47105,9631,37474,Good
+2023-07-05,Wednesday,July,Summer,Regular,99,34990,4800,5430,5130,50350,9614,40736,Mixed
+2023-07-06,Thursday,July,Summer,Regular,98,35540,4860,5430,5320,51150,11253,39897,Good
+2023-07-07,Friday,July,Summer,Regular,94,33750,4580,5300,4990,48620,9219,39401,Good
+2023-07-08,Saturday,July,Summer,Regular,89,33750,4580,5300,4990,48620,9911,38709,Good
+2023-07-09,Sunday,July,Summer,Regular,84,31320,4285,4920,4580,45105,9448,35657,Good
+2023-07-10,Monday,July,Summer,Regular,92,36580,4925,5680,5470,52655,11508,41147,Mixed
+2023-07-11,Tuesday,July,Summer,Regular,100,35010,4800,5430,5130,50370,10904,39466,Good
+2023-07-12,Wednesday,July,Summer,Regular,96,35010,4800,5430,5130,50370,11025,39345,Poor
+2023-07-13,Thursday,July,Summer,Regular,86,35010,4800,5430,5130,50370,10882,39488,Mixed
+2023-07-14,Friday,July,Summer,Regular,96,34470,4595,5350,4990,49405,10269,39136,Mixed
+2023-07-15,Saturday,July,Summer,Regular,97,33750,4580,5300,4990,48620,9845,38775,Mixed
+2023-07-16,Sunday,July,Summer,Regular,89,33730,4580,5300,4990,48600,11290,37310,Poor
+2023-07-17,Monday,July,Summer,Regular,96,33770,4580,5300,4990,48640,9279,39361,Good
+2023-07-18,Tuesday,July,Summer,Regular,95,32490,4360,5170,4850,46870,9167,37703,Mixed
+2023-07-19,Wednesday,July,Summer,Muharram First 10 Days,125,43550,5860,6620,6420,62450,13518,48932,Good
+2023-07-20,Thursday,July,Summer,Muharram First 10 Days,135,48490,6640,7710,7190,70030,13737,56293,Mixed
+2023-07-21,Friday,July,Summer,Muharram First 10 Days,136,50970,6960,8140,7520,73590,14356,59234,Good
+2023-07-22,Saturday,July,Summer,Muharram First 10 Days,140,48270,6485,7430,7040,69225,14636,54589,Mixed
+2023-07-23,Sunday,July,Summer,Muharram First 10 Days,140,49660,6715,7760,7380,71515,14381,57134,Good
+2023-07-24,Monday,July,Summer,Muharram First 10 Days,123,42930,5795,6620,6350,61695,12338,49357,Mixed
+2023-07-25,Tuesday,July,Summer,Muharram First 10 Days,126,46010,6180,7250,6830,66270,13815,52455,Good
+2023-07-26,Wednesday,July,Summer,Muharram First 10 Days,136,42930,5795,6620,6350,61695,11982,49713,Mixed
+2023-07-27,Thursday,July,Summer,Muharram First 10 Days,136,50280,6780,7760,7450,72270,13908,58362,Good
+2023-07-28,Friday,July,Summer,Muharram First 10 Days,136,43550,5860,6620,6420,62450,14029,48421,Good
+2023-07-29,Saturday,July,Summer,Regular,120,36480,4925,5680,5470,52555,10659,41896,Good
+2023-07-30,Sunday,July,Summer,Regular,98,32730,4515,5250,4920,47415,9462,37953,Good
+2023-07-31,Monday,July,Summer,Regular,102,36580,4925,5680,5470,52655,9660,42995,Good
+2023-08-01,Tuesday,August,Summer,Regular,101,31340,4285,4920,4580,45125,7896,37229,Mixed
+2023-08-02,Wednesday,August,Summer,Regular,99,32490,4360,5170,4850,46870,8962,37908,Mixed
+2023-08-03,Thursday,August,Summer,Regular,92,36800,4940,5680,5470,52890,10554,42336,Mixed
+2023-08-04,Friday,August,Summer,Regular,100,36180,4875,5680,5400,52135,9715,42420,Good
+2023-08-05,Saturday,August,Summer,Regular,89,31960,4300,5170,4660,46090,9496,36594,Mixed
+2023-08-06,Sunday,August,Summer,Regular,93,32730,4515,5250,4920,47415,9376,38039,Mixed
+2023-08-07,Monday,August,Summer,Regular,91,33750,4580,5300,4990,48620,10217,38403,Mixed
+2023-08-08,Tuesday,August,Summer,Regular,95,34770,4645,5350,5060,49825,9905,39920,Good
+2023-08-09,Wednesday,August,Summer,Regular,110,34770,4645,5350,5060,49825,10192,39633,Good
+2023-08-10,Thursday,August,Summer,Regular,82,32490,4360,5170,4850,46870,9295,37575,Mixed
+2023-08-11,Friday,August,Summer,Regular,99,34770,4645,5350,5060,49825,10296,39529,Good
+2023-08-12,Saturday,August,Summer,Regular,84,31960,4300,5170,4660,46090,8442,37648,Good
+2023-08-13,Sunday,August,Summer,Regular,91,34770,4645,5350,5060,49825,9783,40042,Mixed
+2023-08-14,Monday,August,Summer,Regular,102,36780,4940,5680,5470,52870,10132,42738,Good
+2023-08-15,Tuesday,August,Summer,Regular,95,34770,4645,5350,5060,49825,9779,40046,Good
+2023-08-16,Wednesday,August,Summer,Regular,87,31340,4285,4920,4580,45125,9553,35572,Good
+2023-08-17,Thursday,August,Summer,Regular,90,32510,4360,5170,4850,46890,9304,37586,Mixed
+2023-08-18,Friday,August,Summer,Regular,99,34790,4645,5350,5060,49845,10265,39580,Good
+2023-08-19,Saturday,August,Summer,Regular,90,32730,4515,5250,4920,47415,9746,37669,Mixed
+2023-08-20,Sunday,August,Summer,Regular,96,33770,4580,5300,4990,48640,9171,39469,Poor
+2023-08-21,Monday,August,Summer,Regular,95,32710,4375,5170,4850,47105,9892,37214,Good
+2023-08-22,Tuesday,August,Summer,Regular,90,36160,4875,5680,5400,52115,10706,41409,Mixed
+2023-08-23,Wednesday,August,Summer,Regular,109,36500,4925,5680,5470,52575,10739,41836,Mixed
+2023-08-24,Thursday,August,Summer,Regular,99,31960,4300,5170,4660,46090,8708,37382,Good
+2023-08-25,Friday,August,Summer,Regular,81,34470,4595,5350,4990,49405,9944,39461,Good
+2023-08-26,Saturday,August,Summer,Regular,96,35540,4860,5430,5320,51150,10510,40640,Mixed
+2023-08-27,Sunday,August,Summer,Regular,90,34790,4645,5350,5060,49845,8971,40874,Mixed
+2023-08-28,Monday,August,Summer,Regular,100,31340,4285,4920,4580,45125,9251,35874,Good
+2023-08-29,Tuesday,August,Summer,Regular,89,31320,4285,4920,4580,45105,9437,35668,Good
+2023-08-30,Wednesday,August,Summer,Regular,94,36800,4940,5680,5470,52890,12082,40808,Good
+2023-08-31,Thursday,August,Summer,Regular,98,35540,4860,5430,5320,51150,10394,40756,Mixed
+2023-09-01,Friday,September,Summer,Regular,100,36800,4940,5680,5470,52890,11781,41109,Mixed
+2023-09-02,Saturday,September,Summer,Regular,87,30720,4220,4920,4510,44370,9631,34739,Mixed
+2023-09-03,Sunday,September,Summer,Regular,92,36780,4940,5680,5470,52870,10560,42310,Poor
+2023-09-04,Monday,September,Summer,Regular,91,33030,4565,5250,4990,47835,10227,37608,Good
+2023-09-05,Tuesday,September,Summer,Regular,90,36480,4925,5680,5470,52555,10237,42318,Good
+2023-09-06,Wednesday,September,Summer,Regular,106,34790,4785,5430,5130,50135,10839,39296,Mixed
+2023-09-07,Thursday,September,Summer,Regular,97,31020,4235,4920,4510,44685,10300,34385,Good
+2023-09-08,Friday,September,Summer,Regular,86,30700,4220,4920,4510,44350,9508,34842,Good
+2023-09-09,Saturday,September,Summer,Regular,101,32710,4375,5170,4850,47105,10379,36726,Good
+2023-09-10,Sunday,September,Summer,Regular,109,36800,4940,5680,5470,52890,10894,41996,Mixed
+2023-09-11,Monday,September,Summer,Regular,101,36500,4925,5680,5470,52575,10353,42222,Mixed
+2023-09-12,Tuesday,September,Summer,Regular,84,31000,4235,4920,4510,44665,8804,35861,Good
+2023-09-13,Wednesday,September,Summer,Regular,91,34990,4800,5430,5130,50350,9239,41111,Mixed
+2023-09-14,Thursday,September,Summer,Regular,103,36800,4940,5680,5470,52890,11230,41660,Good
+2023-09-15,Friday,September,Summer,Regular,90,32730,4515,5250,4920,47415,9585,37830,Good
+2023-09-16,Saturday,September,Summer,Regular,97,35560,4860,5430,5320,51170,10298,40872,Poor
+2023-09-17,Sunday,September,Summer,Regular,100,36480,4925,5680,5470,52555,9717,42838,Good
+2023-09-18,Monday,September,Summer,Regular,88,32730,4515,5250,4920,47415,9929,37486,Mixed
+2023-09-19,Tuesday,September,Summer,Regular,94,31320,4285,4920,4580,45105,8610,36495,Good
+2023-09-20,Wednesday,September,Summer,Regular,73,33750,4580,5300,4990,48620,10121,38499,Mixed
+2023-09-21,Thursday,September,Summer,Regular,88,35560,4860,5430,5320,51170,9900,41270,Mixed
+2023-09-22,Friday,September,Summer,Regular,93,34470,4595,5350,4990,49405,9466,39939,Good
+2023-09-23,Saturday,September,Summer,Regular,86,36580,4925,5680,5470,52655,10899,41756,Good
+2023-09-24,Sunday,September,Summer,Regular,105,36180,4875,5680,5400,52135,10624,41511,Good
+2023-09-25,Monday,September,Summer,Regular,85,32710,4515,5250,4920,47395,9595,37800,Good
+2023-09-26,Tuesday,September,Summer,Regular,92,34790,4645,5350,5060,49845,11874,37971,Good
+2023-09-27,Wednesday,September,Summer,Eid Milad un Nabi,124,43330,5845,6620,6420,62215,12962,49253,Mixed
+2023-09-28,Thursday,September,Summer,Regular,104,36480,4925,5680,5470,52555,11649,40906,Poor
+2023-09-29,Friday,September,Summer,Regular,85,30920,4235,4920,4510,44585,9076,35509,Mixed
+2023-09-30,Saturday,September,Summer,Regular,102,36160,4875,5680,5400,52115,10140,41975,Good
+2023-10-01,Sunday,October,Spring-Autumn,Regular,50,11370,2135,0,0,13505,826,12679,Mixed
+2023-10-02,Monday,October,Spring-Autumn,Regular,46,11750,2200,0,0,13950,1192,12758,Good
+2023-10-03,Tuesday,October,Spring-Autumn,Regular,51,11370,2120,0,0,13490,859,12631,Good
+2023-10-04,Wednesday,October,Spring-Autumn,Regular,50,11750,2200,0,0,13950,751,13199,Good
+2023-10-05,Thursday,October,Spring-Autumn,Regular,47,11750,2200,0,0,13950,1088,12862,Good
+2023-10-06,Friday,October,Spring-Autumn,Regular,50,12400,2380,0,0,14780,961,13819,Mixed
+2023-10-07,Saturday,October,Spring-Autumn,Regular,48,11750,2200,0,0,13950,844,13106,Mixed
+2023-10-08,Sunday,October,Spring-Autumn,Regular,50,11370,2135,0,0,13505,1022,12483,Good
+2023-10-09,Monday,October,Spring-Autumn,Regular,52,10970,2120,0,0,13090,973,12117,Good
+2023-10-10,Tuesday,October,Spring-Autumn,Regular,55,12480,2395,0,0,14875,1075,13800,Mixed
+2023-10-11,Wednesday,October,Spring-Autumn,Regular,45,12400,2380,0,0,14780,1218,13562,Mixed
+2023-10-12,Thursday,October,Spring-Autumn,Regular,57,11670,2185,0,0,13855,1004,12851,Good
+2023-10-13,Friday,October,Spring-Autumn,Regular,43,11750,2200,0,0,13950,998,12952,Mixed
+2023-10-14,Saturday,October,Spring-Autumn,Regular,49,11370,2135,0,0,13505,897,12608,Mixed
+2023-10-15,Sunday,October,Spring-Autumn,Regular,52,11750,2200,0,0,13950,1040,12910,Mixed
+2023-10-16,Monday,October,Spring-Autumn,Regular,50,12400,2380,0,0,14780,1141,13639,Good
+2023-10-17,Tuesday,October,Spring-Autumn,Regular,47,11750,2185,0,0,13935,836,13099,Mixed
+2023-10-18,Wednesday,October,Spring-Autumn,Regular,49,11370,2135,0,0,13505,883,12622,Good
+2023-10-19,Thursday,October,Spring-Autumn,Regular,48,12480,2395,0,0,14875,1107,13768,Mixed
+2023-10-20,Friday,October,Spring-Autumn,Regular,47,11670,2185,0,0,13855,1073,12782,Good
+2023-10-21,Saturday,October,Spring-Autumn,Regular,52,11750,2185,0,0,13935,953,12982,Good
+2023-10-22,Sunday,October,Spring-Autumn,Regular,51,12400,2380,0,0,14780,1140,13640,Good
+2023-10-23,Monday,October,Spring-Autumn,Regular,47,11750,2185,0,0,13935,1025,12910,Good
+2023-10-24,Tuesday,October,Spring-Autumn,Regular,53,11670,2185,0,0,13855,760,13095,Mixed
+2023-10-25,Wednesday,October,Spring-Autumn,Regular,51,11750,2200,0,0,13950,911,13039,Mixed
+2023-10-26,Thursday,October,Spring-Autumn,Regular,52,13180,2460,0,0,15640,1075,14565,Good
+2023-10-27,Friday,October,Spring-Autumn,Regular,52,12780,2445,0,0,15225,942,14283,Good
+2023-10-28,Saturday,October,Spring-Autumn,Regular,47,10970,2120,0,0,13090,872,12218,Good
+2023-10-29,Sunday,October,Spring-Autumn,Regular,48,11750,2185,0,0,13935,1192,12743,Mixed
+2023-10-30,Monday,October,Spring-Autumn,Regular,52,11370,2135,0,0,13505,924,12581,Mixed
+2023-10-31,Tuesday,October,Spring-Autumn,Regular,52,11750,2200,0,0,13950,1005,12945,Good
+2023-11-01,Wednesday,November,Spring-Autumn,Regular,49,11750,2200,0,0,13950,778,13172,Good
+2023-11-02,Thursday,November,Spring-Autumn,Regular,50,11370,2120,0,0,13490,934,12556,Good
+2023-11-03,Friday,November,Spring-Autumn,Regular,54,12400,2380,0,0,14780,984,13796,Good
+2023-11-04,Saturday,November,Spring-Autumn,Regular,47,12400,2380,0,0,14780,1228,13552,Good
+2023-11-05,Sunday,November,Spring-Autumn,Regular,51,12480,2395,0,0,14875,922,13953,Good
+2023-11-06,Monday,November,Spring-Autumn,Regular,49,11370,2135,0,0,13505,1109,12396,Mixed
+2023-11-07,Tuesday,November,Spring-Autumn,Regular,49,11750,2200,0,0,13950,993,12957,Mixed
+2023-11-08,Wednesday,November,Spring-Autumn,Regular,53,11370,2135,0,0,13505,724,12780,Good
+2023-11-09,Thursday,November,Spring-Autumn,Regular,52,12400,2380,0,0,14780,812,13968,Good
+2023-11-10,Friday,November,Spring-Autumn,Regular,52,10970,2120,0,0,13090,1125,11965,Good
+2023-11-11,Saturday,November,Spring-Autumn,Regular,54,11370,2135,0,0,13505,852,12653,Good
+2023-11-12,Sunday,November,Spring-Autumn,Regular,50,13180,2460,0,0,15640,870,14770,Good
+2023-11-13,Monday,November,Spring-Autumn,Regular,52,12400,2380,0,0,14780,802,13978,Good
+2023-11-14,Tuesday,November,Spring-Autumn,Regular,48,10970,2120,0,0,13090,1004,12086,Good
+2023-11-15,Wednesday,November,Spring-Autumn,Regular,51,12400,2380,0,0,14780,1084,13696,Good
+2023-11-16,Thursday,November,Spring-Autumn,Regular,49,12480,2395,0,0,14875,1063,13812,Good
+2023-11-17,Friday,November,Spring-Autumn,Regular,50,11670,2185,0,0,13855,903,12952,Good
+2023-11-18,Saturday,November,Spring-Autumn,Regular,52,10970,2120,0,0,13090,908,12182,Mixed
+2023-11-19,Sunday,November,Spring-Autumn,Regular,47,10970,2120,0,0,13090,917,12173,Good
+2023-11-20,Monday,November,Spring-Autumn,Regular,57,11370,2135,0,0,13505,974,12531,Good
+2023-11-21,Tuesday,November,Spring-Autumn,Regular,46,13180,2460,0,0,15640,1117,14523,Good
+2023-11-22,Wednesday,November,Spring-Autumn,Regular,45,10970,2120,0,0,13090,840,12250,Good
+2023-11-23,Thursday,November,Spring-Autumn,Regular,54,11670,2185,0,0,13855,1068,12787,Mixed
+2023-11-24,Friday,November,Spring-Autumn,Regular,52,11370,2120,0,0,13490,995,12495,Mixed
+2023-11-25,Saturday,November,Spring-Autumn,Regular,52,12400,2380,0,0,14780,933,13847,Mixed
+2023-11-26,Sunday,November,Spring-Autumn,Regular,52,11750,2200,0,0,13950,958,12992,Good
+2023-11-27,Monday,November,Spring-Autumn,Regular,49,11370,2135,0,0,13505,899,12606,Good
+2023-11-28,Tuesday,November,Spring-Autumn,Regular,46,11750,2200,0,0,13950,966,12984,Good
+2023-11-29,Wednesday,November,Spring-Autumn,Regular,50,11370,2135,0,0,13505,948,12557,Good
+2023-11-30,Thursday,November,Spring-Autumn,Regular,47,11750,2200,0,0,13950,889,13061,Good
+2023-12-01,Friday,December,Winter,Regular,23,5610,1125,0,0,6735,461,6274,Good
+2023-12-02,Saturday,December,Winter,Regular,21,5610,985,0,0,6595,576,6019,Good
+2023-12-03,Sunday,December,Winter,Regular,20,4830,935,0,0,5765,396,5369,Mixed
+2023-12-04,Monday,December,Winter,Regular,21,4830,920,0,0,5750,462,5288,Mixed
+2023-12-05,Tuesday,December,Winter,Regular,22,5610,985,0,0,6595,556,6039,Mixed
+2023-12-06,Wednesday,December,Winter,Regular,21,4830,935,0,0,5765,454,5311,Mixed
+2023-12-07,Thursday,December,Winter,Regular,20,5610,985,0,0,6595,433,6162,Mixed
+2023-12-08,Friday,December,Winter,Regular,22,5610,985,0,0,6595,461,6134,Good
+2023-12-09,Saturday,December,Winter,Regular,22,4830,935,0,0,5765,396,5368,Good
+2023-12-10,Sunday,December,Winter,Regular,21,4910,935,0,0,5845,435,5410,Good
+2023-12-11,Monday,December,Winter,Regular,21,5610,1140,0,0,6750,576,6174,Good
+2023-12-12,Tuesday,December,Winter,Regular,22,4830,935,0,0,5765,454,5311,Good
+2023-12-13,Wednesday,December,Winter,Regular,19,4830,920,0,0,5750,404,5346,Good
+2023-12-14,Thursday,December,Winter,Regular,19,5610,985,0,0,6595,488,6107,Good
+2023-12-15,Friday,December,Winter,Regular,20,4830,920,0,0,5750,335,5415,Good
+2023-12-16,Saturday,December,Winter,Regular,21,5610,985,0,0,6595,430,6165,Good
+2023-12-17,Sunday,December,Winter,Regular,22,5310,935,0,0,6245,349,5896,Good
+2023-12-18,Monday,December,Winter,Regular,24,4830,920,0,0,5750,410,5340,Good
+2023-12-19,Tuesday,December,Winter,Regular,23,4830,920,0,0,5750,404,5346,Mixed
+2023-12-20,Wednesday,December,Winter,Regular,21,4830,920,0,0,5750,364,5386,Good
+2023-12-21,Thursday,December,Winter,Regular,21,4830,935,0,0,5765,389,5376,Good
+2023-12-22,Friday,December,Winter,Regular,20,4830,920,0,0,5750,466,5284,Good
+2023-12-23,Saturday,December,Winter,Regular,21,5610,1140,0,0,6750,395,6355,Mixed
+2023-12-24,Sunday,December,Winter,Regular,21,5610,1125,0,0,6735,456,6279,Good
+2023-12-25,Monday,December,Winter,Regular,22,5610,985,0,0,6595,459,6136,Good
+2023-12-26,Tuesday,December,Winter,Regular,20,4910,935,0,0,5845,359,5486,Good
+2023-12-27,Wednesday,December,Winter,Regular,22,5610,1140,0,0,6750,429,6321,Good
+2023-12-28,Thursday,December,Winter,Regular,24,4830,920,0,0,5750,395,5355,Good
+2023-12-29,Friday,December,Winter,Regular,21,5610,1125,0,0,6735,472,6263,Good
+2023-12-30,Saturday,December,Winter,Regular,22,5610,1125,0,0,6735,387,6348,Good
+2023-12-31,Sunday,December,Winter,Regular,23,5610,1140,0,0,6750,448,6302,Good
